@@ -1,0 +1,7 @@
+# One package per line. Install everything with:  pip install -r requirements.txt
+# "==5.2.*" means any 5.2.x version (it must match the Hopsworks server version).
+hopsworks[python]==5.2.*
+pandas
+numpy
+requests
+python-dotenv
