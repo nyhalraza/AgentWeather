@@ -16,7 +16,7 @@ AQI, temperature (°C), precipitation (mm and rain probability), humidity (%), U
 - [x] Historical backfill: 3 years of hourly data
 - [x] Feature engineering: time features, rate of change, rolling means, 24 h lags, 24 h-ahead targets
 - [x] Feature Store: raw and feature tables in Hopsworks, checked after upload
-- [ ] EDA for each metric
+- [x] EDA for each metric
 - [ ] Hourly ingestion with GitHub Actions
 - [ ] Training: statistical, classical ML and LSTM models against a naive baseline, with a model registry
 - [ ] SHAP/LIME explanations
