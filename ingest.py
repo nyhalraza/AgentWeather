@@ -122,7 +122,7 @@ def main():
     for name, df in (("raw_observations", raw_df), ("weather_features", feats)):
         fg = fs.get_feature_group(name, version=1)
         print(f"Writing {len(df)} rows to {name} ...")
-        fg.insert(match_schema(df, fg), wait=True)
+        fg.insert(match_schema(df, fg), wait=False)
     print("Done.")
 
 
